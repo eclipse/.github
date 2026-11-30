@@ -19,4 +19,4 @@ Eclipse Foundation projects and their project resources can also be explored her
 New to open source? Visit our ["How to contribute page"](https://www.eclipse.org/contribute/) to get started.
 
 ## Community
-All Eclipse Foundation projects follow the [Eclipse Development Process](https://www.eclipse.org/projects/dev_process/), which ensures meritocracy, diversity, vendor neutrality and business-friendliness. Everyone who takes part is expected to uphold our [Community Code of Conduct](https://github.com/eclipse/.github/blob/master/CODE_OF_CONDUCT.md).
+All Eclipse Foundation projects follow the [Eclipse Foundation Development Process](https://www.eclipse.org/projects/dev_process/), which ensures meritocracy, diversity, vendor neutrality and business-friendliness. Everyone who takes part is expected to uphold our [Community Code of Conduct](https://github.com/eclipse/.github/blob/master/CODE_OF_CONDUCT.md).
